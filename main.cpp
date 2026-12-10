@@ -1,7 +1,13 @@
- #include <iostream>
+
+
+#include <iostream>
 using namespace std;
 
 int main() {
-    cout << "Hello, World!" << endl;
+     int a = 5;
+     int b = 10;
+
+
+    cout << "Sum of two numbers: " << a + b << endl;
     return 0;
 }
