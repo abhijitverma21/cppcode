@@ -11,7 +11,7 @@ int main() {
     double weight = 55.69887;
     //boolean
     bool isMale = true;
-    bool isgirl = false;
+    bool isgirl = true;
 
     cout <<  count << endl;
     cout << share << endl;
